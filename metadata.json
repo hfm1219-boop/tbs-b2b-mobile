@@ -1,0 +1,6 @@
+{
+  "name": "TBS B2B Mobile",
+  "description": "App móvil nativa para clientes B2B de TBS, desarrollada con Expo y React Native.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
